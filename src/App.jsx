@@ -1,14 +1,7 @@
-import Card from "./components/Card";
-import { characters } from "./data/data";
+import MainMenu from "./components/MainMenu";
 
 function App() {
-  return (
-    <div className="flex flex-wrap justify-center text-center gap-4">
-      {characters.map((character) => (
-        <Card character={character} key={character.name} />
-      ))}
-    </div>
-  );
+  return <MainMenu />;
 }
 
 export default App;

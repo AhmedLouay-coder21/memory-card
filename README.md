@@ -20,12 +20,12 @@ This project follows [The Odin Project's Memory Card assignment](https://www.the
 ## Features
 
 - [x] Reusable character card component
-- [ ] Load character names and images from an external API
-- [ ] Shuffle the cards after each selection
-- [ ] Track selected and unselected characters during a game
+- [x] Shuffle the cards after each selection
+- [x] Track selected and unselected characters during a game
+- [x] Add multiple difficulty levels
 - [ ] Track current and best scores; reset the current score for a repeat selection
 - [ ] Detect a win when all characters are selected correctly without repetition, then reset the game
-- [ ] Add multiple difficulty levels
+- [ ] Add game over screen
 
 ## Built With
 
