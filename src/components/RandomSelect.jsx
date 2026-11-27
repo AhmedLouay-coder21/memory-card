@@ -1,7 +1,7 @@
 import Card from "./Card";
 
 function RandomSelect({ list, handleScore, handleSelectedList }) {
-  const charactersBatch = [...list].sort(() => Math.random() - 0.5).slice(0, list.length / 2);
+  const charactersBatch = [...list].sort(() => Math.random() - 0.5);
   const handleCLick = (name) => {
     handleSelectedList(name);
     handleScore();

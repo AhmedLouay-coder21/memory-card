@@ -16,6 +16,7 @@ html,
       )
       5 4,
     pointer;
+  color: white;
 }
 #root {
   min-height: 100vh;
