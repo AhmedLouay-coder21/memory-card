@@ -2,6 +2,7 @@ import { useState } from "react";
 import { characters } from "../data/data";
 import RandomSelect from "./RandomSelect";
 import GameOver from "./GameOver";
+import Win from "./Win";
 
 function GameStart({ win = 6, onMainMenu }) {
   const [randomCharacters, setRandomCharacters] = useState(() =>
@@ -10,10 +11,14 @@ function GameStart({ win = 6, onMainMenu }) {
   const [score, setScore] = useState(0);
   const [SelectedList, setSelectedList] = useState([]);
   const [isGameOver, setIsGameOver] = useState(false);
+  const [isWin, setIsWin] = useState(false);
 
   function handleSelectedList(name) {
     if (SelectedList.includes(name)) {
       setIsGameOver(true);
+    }
+    if (SelectedList.length + 1 == randomCharacters.length) {
+      setIsWin(true);
     }
     setSelectedList([...SelectedList, name]);
   }
@@ -25,9 +30,13 @@ function GameStart({ win = 6, onMainMenu }) {
     setScore(0);
     setSelectedList([]);
     setIsGameOver(false);
+    setIsWin(false);
   }
   if (isGameOver) {
     return <GameOver onRetry={handleRetry} onMainMenu={onMainMenu} />;
+  }
+  if (isWin) {
+    return <Win onRetry={handleRetry} onMainMenu={onMainMenu} />;
   }
 
   return (

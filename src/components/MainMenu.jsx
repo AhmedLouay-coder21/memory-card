@@ -48,7 +48,7 @@ function MainMenu() {
         {levels.map((level, index) => (
           <div key={level.key} className="flex items-center gap-3">
             <img
-              src="/assets/Golden_Sword.png"
+              src="/assets/KeyBoardCursor/Golden_Sword.png"
               alt=""
               className={`w-15 h-15 object-contain rotate-[110deg] ${
                 selectedIndex === index ? "visible" : "invisible"

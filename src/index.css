@@ -25,7 +25,7 @@ html,
   align-items: center;
 }
 body {
-  background-image: url("/assets/ninjago-dancing.gif");
+  background-image: url("/assets/Background/ninjago-dancing.gif");
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;

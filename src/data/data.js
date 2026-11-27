@@ -1,74 +1,74 @@
 export const characters = [
   {
     name: "Acronix",
-    image: "/assets/Acronix.jpg",
+    image: "/assets/Characters/Acronix.jpg",
   },
   {
     name: "Chen",
-    image: "/assets/Chen.jpg",
+    image: "/assets/Characters/Chen.jpg",
   },
   {
     name: "Cole",
-    image: "/assets/Cole.jpg",
+    image: "/assets/Characters/Cole.jpg",
   },
   {
     name: "General Cryptor",
-    image: "/assets/Cryptor.jpg",
+    image: "/assets/Characters/Cryptor.jpg",
   },
   {
     name: "Garmadon",
-    image: "/assets/Garmadon.jpg",
+    image: "/assets/Characters/Garmadon.jpg",
   },
   {
     name: "General Kozu",
-    image: "/assets/General_Kozu.jpg",
+    image: "/assets/Characters/General_Kozu.jpg",
   },
   {
     name: "Jay",
-    image: "/assets/Jay.jpg",
+    image: "/assets/Characters/Jay.jpg",
   },
   {
     name: "Kai",
-    image: "/assets/Kai.jpg",
+    image: "/assets/Characters/Kai.jpg",
   },
   {
     name: "Krux",
-    image: "/assets/Krux.jpg",
+    image: "/assets/Characters/Krux.jpg",
   },
   {
     name: "Lloyd Possessed",
-    image: "/assets/Lloyd_Morro.jpg",
+    image: "/assets/Characters/Lloyd_Morro.jpg",
   },
   {
     name: "Lloyd",
-    image: "/assets/Lloyd.jpg",
+    image: "/assets/Characters/Lloyd.jpg",
   },
   {
     name: "Master Wu",
-    image: "/assets/Master_Wu.jpg",
+    image: "/assets/Characters/Master_Wu.jpg",
   },
   {
     name: "Morro",
-    image: "/assets/Morro.jpg",
+    image: "/assets/Characters/Morro.jpg",
   },
   {
     name: "Nadakhan",
-    image: "/assets/Nadakhan.jpg",
+    image: "/assets/Characters/Nadakhan.jpg",
   },
   {
     name: "Nya",
-    image: "/assets/Nya.jpg",
+    image: "/assets/Characters/Nya.jpg",
   },
   {
     name: "Pythor",
-    image: "/assets/Pythor.jpg",
+    image: "/assets/Characters/Pythor.jpg",
   },
   {
     name: "Samukai",
-    image: "/assets/Samukai.jpg",
+    image: "/assets/Characters/Samukai.jpg",
   },
   {
     name: "Zane",
-    image: "/assets/Zane.jpg",
+    image: "/assets/Characters/Zane.jpg",
   },
 ];
