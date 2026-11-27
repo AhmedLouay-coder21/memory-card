@@ -1,26 +1,43 @@
 import { useState } from "react";
 import { characters } from "../data/data";
 import RandomSelect from "./RandomSelect";
+import GameOver from "./GameOver";
 
-function GameStart({ win = 6 }) {
-  const randomCharacters = [...characters].sort(() => Math.random() - 0.5).slice(0, win);
+function GameStart({ win = 6, onMainMenu }) {
+  const [randomCharacters, setRandomCharacters] = useState(() =>
+    [...characters].sort(() => Math.random() - 0.5).slice(0, win),
+  );
   const [score, setScore] = useState(0);
   const [SelectedList, setSelectedList] = useState([]);
+  const [isGameOver, setIsGameOver] = useState(false);
+
   function handleSelectedList(name) {
+    if (SelectedList.includes(name)) {
+      setIsGameOver(true);
+    }
     setSelectedList([...SelectedList, name]);
   }
-  function handleScore() {
-    setScore((prev) => prev + 1);
+  function handleScore(newScore = 1) {
+    setScore((prev) => prev + newScore);
+  }
+  function handleRetry() {
+    setRandomCharacters([...characters].sort(() => Math.random() - 0.5).slice(0, win));
+    setScore(0);
+    setSelectedList([]);
+    setIsGameOver(false);
+  }
+  if (isGameOver) {
+    return <GameOver onRetry={handleRetry} onMainMenu={onMainMenu} />;
   }
 
   return (
-    <div className="flex flex-col text-center gap-20">
+    <div className="flex flex-col mt-10 text-center gap-20">
       <RandomSelect
         list={randomCharacters}
         handleScore={handleScore}
         handleSelectedList={handleSelectedList}
       />
-      <div className="Score">Score: {score}</div>
+      <div className="Score mt-10 absolute text-[20px] top-0 right-0 left-0">Score: {score}</div>
     </div>
   );
 }
