@@ -34,9 +34,13 @@ function MainMenu() {
   const handleNavigation = (num) => {
     setSelectedIndex((prev) => Math.max(0, Math.min(2, prev + num)));
   };
+  const onSelectLevel = (index) => {
+    setWin(levels[index].win);
+    setGameStarted(true);
+  };
 
   if (gameStarted) {
-    return <GameStart win={win} />;
+    return <GameStart win={win} onMainMenu={() => setGameStarted(false)} />;
   }
   return (
     <div className="MainMenu flex flex-col">
@@ -50,7 +54,7 @@ function MainMenu() {
                 selectedIndex === index ? "visible" : "invisible"
               }`}
             />
-            <Button key={level.key} name={level.name} onClick={() => onSelectLevel(level.name)} />
+            <Button key={level.key} name={level.name} onClick={() => onSelectLevel(index)} />
           </div>
         ))}
       </KeyboardNav>
