@@ -43,21 +43,26 @@ function MainMenu() {
     return <GameStart win={win} onMainMenu={() => setGameStarted(false)} />;
   }
   return (
-    <div className="MainMenu flex flex-col">
-      <KeyboardNav onNavigate={handleNavigation} onEnter={handleEnter}>
-        {levels.map((level, index) => (
-          <div key={level.key} className="flex items-center gap-3">
-            <img
-              src="/assets/KeyBoardCursor/Golden_Sword.png"
-              alt=""
-              className={`w-15 h-15 object-contain rotate-[110deg] ${
-                selectedIndex === index ? "visible" : "invisible"
-              }`}
-            />
-            <Button key={level.key} name={level.name} onClick={() => onSelectLevel(index)} />
-          </div>
-        ))}
-      </KeyboardNav>
+    <div className="flex flex-col items-center">
+      <div className="Logo">
+        <img src="/assets/Logo/Lego_Ninjago_Logo.jpg" alt="" />
+      </div>
+      <div className="MainMenu flex flex-col">
+        <KeyboardNav onNavigate={handleNavigation} onEnter={handleEnter}>
+          {levels.map((level, index) => (
+            <div key={level.key} className="flex items-center gap-3">
+              <img
+                src="/assets/KeyBoardCursor/Golden_Sword.png"
+                alt=""
+                className={`w-15 h-15 object-contain rotate-[110deg] ${
+                  selectedIndex === index ? "visible" : "invisible"
+                }`}
+              />
+              <Button key={level.key} name={level.name} onClick={() => onSelectLevel(index)} />
+            </div>
+          ))}
+        </KeyboardNav>
+      </div>
     </div>
   );
 }
