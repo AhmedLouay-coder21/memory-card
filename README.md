@@ -23,7 +23,7 @@ This project follows [The Odin Project's Memory Card assignment](https://www.the
 - [x] Shuffle the cards after each selection
 - [x] Track selected and unselected characters during a game
 - [x] Add multiple difficulty levels
-- [ ] Track current and best scores; reset the current score for a repeat selection
+- [x] Track current and best scores; reset the current score for a repeat selection
 - [x] Detect a win when all characters are selected correctly without repetition, then reset the game
 - [x] Add game over screen
 
